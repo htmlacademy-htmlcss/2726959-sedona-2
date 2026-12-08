@@ -103,16 +103,16 @@
           <p class="services-phrase-description">Опытный персонал и качественное обслуживание!</p>
           <!--Список услуг-->
           <ul class="services-list">
-            <li class="services-item background-pale house-icon">
-              <h3 class="services-title">Жильё</h3>
+            <li class="services-item background-pale">
+              <h3 class="services-title house-icon">Жильё</h3>
               <p class="services-description">Рекомендуем пожить<br> в настоящем мотеле, <br>всё как в кино!</p>
             </li>
-            <li class="services-item food-icon">
-              <h3 class="services-title">Еда</h3>
+            <li class="services-item">
+              <h3 class="services-title food-icon">Еда</h3>
               <p class="services-description">Всегда заказывайте <br>топовый фирменный бургер, <br>вы не разочаруетесь!</p>
             </li>
-            <li class="services-item background-pale souvenir-icon">
-              <h3 class="services-title">Сувениры</h3>
+            <li class="services-item background-pale">
+              <h3 class="services-title souvenir-icon">Сувениры</h3>
               <p class="services-description">Не только китайского, <br>но и настоящего местного <br>производства!</p>
             </li>
           </ul>
@@ -203,7 +203,9 @@
           <form class="search-form" action="https://echo.htmlacademy.ru/" method="post">
             <div class="field-date-group">
               <div class="date-field">
-                <label class="date-label" for="check-in">Дата Заезда:</label>
+                <label class="date-label" for="check-in">
+                  <span>Дата Заезда:</span>
+                </label>
                 <div class="date-input-wrapper">
                   <input class="date-input-custom" type="text" id="check-in-custom" name="check-in-custom" placeholder="Укажите дату" value="27 апреля 2020" readonly autocomplete="off" required>
                   <button type="button" class="date-icon" aria-label="Открыть календарь">
@@ -217,7 +219,9 @@
                 </div>
               </div>
               <div class="date-field">
-                <label class="date-label" for="check-out">Дата Выезда:</label>
+                <label class="date-label" for="check-out">
+                  <span>Дата Выезда:</span>
+                </label>
                 <div class="date-input-wrapper">
                   <input class="date-input-custom" type="text" id="check-out-custom" name="check-out-custom" placeholder="Укажите дату" value="1 сентября 2023" readonly autocomplete="off" required>
                   <button type="button" class="date-icon" aria-label="Открыть календарь">
@@ -233,7 +237,9 @@
             </div>
             <div class="field-count-group">
               <div class="guests-field">
-                <label class="guests-label" for="adults">Взрослые:</label>
+                <label class="guests-label" for="adults">
+                  <span>Взрослые:</span>
+                </label>
                 <div class="guests-counter-wrapper">
                   <button type="button" class="guests-counter-btn counter-minus" aria-label="Уменьшить количество взрослых">
                     <span class="text-minus">−</span>
@@ -245,7 +251,9 @@
                 </div>
               </div>
               <div class="guests-field">
-                <label class="guests-label" for="childrens">Дети:</label>
+                <label class="guests-label" for="childrens">
+                  <span>Дети:</span>
+                </label>
                 <span class="tooltip" role="tooltip">
                   <button class="tooltip-toggle" type="button" aria-labelledby="tooltip-label-text">
                     <svg class="tooltip-icon" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 26 26">
