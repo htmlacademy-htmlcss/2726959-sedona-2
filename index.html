@@ -5,6 +5,7 @@
     <meta charset="utf-8">
     <link href="styles/style.css" rel="stylesheet">
     <link rel="icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
     <title>Сайт города Седона.</title>
   </head>
 
@@ -195,7 +196,7 @@
     <!--Модальное окно поиска гостиниц-->
     <div class="modal-container modal-container-close">
       <div class="modal modal-search">
-        <button class="modal-close-button">
+        <button class="modal-close-button" type="button">
           <span class="visually-hidden">Закрыть</span>
         </button>
         <section class="modal-content">
@@ -203,7 +204,7 @@
           <form class="search-form" action="https://echo.htmlacademy.ru/" method="post">
             <div class="field-date-group">
               <div class="date-field">
-                <label class="date-label" for="check-in">
+                <label class="date-label" for="check-in-custom">
                   <span>Дата Заезда:</span>
                 </label>
                 <div class="date-input-wrapper">
@@ -219,7 +220,7 @@
                 </div>
               </div>
               <div class="date-field">
-                <label class="date-label" for="check-out">
+                <label class="date-label" for="check-out-custom">
                   <span>Дата Выезда:</span>
                 </label>
                 <div class="date-input-wrapper">
@@ -231,7 +232,7 @@
                       <path fill="currentColor" d="M8 10q.5 0 .5-.5T8 9t-.5.5.5.5M10.3 10q.4 0 .4-.5t-.4-.5-.6.5.6.5M5.8 11q-.5 0-.5.5t.5.5.5-.5-.5-.5M3.5 10q.5 0 .5-.5T3.5 9t-.5.5.5.5M3.5 11q-.5 0-.5.5t.5.5.5-.5-.5-.5M8 11q-.5 0-.5.5t.5.5.5-.5T8 11M10.3 11q-.6 0-.6.5t.6.5.4-.5-.4-.5M12.5 10q.5 0 .5-.5t-.5-.5-.5.5.5.5M12.5 11q-.5 0-.5.5t.5.5.5-.5-.5-.5"/>
                     </svg>
                   </button>
-                  <input class="date-input" type="date" id="check-out" name="check-out" required>
+                  <input class="date-input" type="date" id="check-out" name="check-out" tabindex="-1" aria-hidden="true" required>
                 </div>
               </div>
             </div>

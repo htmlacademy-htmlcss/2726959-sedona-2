@@ -153,22 +153,27 @@ body {
   color: #FFFFFF;
 }
 /*-------------green------------------*/
-.button-green:hover{
+.button-green:hover,
+.button[aria-pressed="true"]:hover {
   background-color: #6C9E42;
 }
-.button-green:active{
+.button-green:active,
+.button[aria-pressed="true"]:active {
   background-color: #7DB54F;
   color: rgba(255, 255, 255, 0.3);
 }
-.button-green:focus{
+.button-green:focus,
+.button[aria-pressed="true"]:focus {
   background-color: #6C9E42;
   outline: none;
 }
-.button-green:focus-visible{
+.button-green:focus-visible,
+.button[aria-pressed="true"]:focus-visible {
   background-color: #6C9E42;
   outline: none;
 }
-.button-green:disabled{
+.button-green:disabled,
+.button[aria-pressed="true"]:disabled {
   background-color: #E5E5E5;
   color: #FFFFFF;
 }
@@ -346,18 +351,33 @@ body {
   background: #7DB54F;
 }
 /*-------------------------------*/
-.navigation-link-logo:hover,
-.navigation-link-logo:active,
+.navigation-link-logo:hover {
+  opacity: 0.7;
+}
+.navigation-link-logo:active {
+  opacity: 0.7;
+  transform: translateY(-2px) scale(0.96);
+}
 .navigation-link-logo:focus {
   opacity: 0.7;
 }
-.navigation-link:hover,
-.navigation-link:active,
+.navigation-link:hover {
+  color: #756157;
+}
+.navigation-link:active {
+  color: #756157;
+  opacity: 0.5;
+}
 .navigation-link:focus {
   color: #756157;
 }
-.navigation-user-link:not(.button):hover,
-.navigation-user-link:not(.button):active,
+.navigation-user-link:not(.button):hover {
+  opacity: 0.5;
+}
+.navigation-user-link:not(.button):active {
+  opacity: 0.5;
+  transform: translateY(2px) scale(0.96);
+}
 .navigation-user-link:not(.button):focus {
   opacity: 0.5;
 }
@@ -542,7 +562,7 @@ body {
   flex-wrap: wrap;
   min-height: 385px;
 
-  justify-content: center;
+  justify-content: flex-start;
 }
 .services-item {
   display: flex;
